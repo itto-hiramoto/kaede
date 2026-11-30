@@ -39,11 +39,11 @@
     "test": "vscode-tmgrammar-test -g syntaxes/kaede.tmLanguage.json 'tests/**/*.kd'"
   },
   "dependencies": {
-    "vscode-languageclient": "^11.0.0"
+    "vscode-languageclient": "^11.0.1"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "@types/vscode": "^1.145.0",
+    "@types/node": "^26.6.11",
+    "@types/vscode": "^1.146.0",
     "typescript": "^7.0.2",
     "vscode-tmgrammar-test": "^0.1.3"
   }
