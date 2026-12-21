@@ -42,9 +42,9 @@
     "vscode-languageclient": "^11.0.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "@types/vscode": "^1.145.0",
-    "typescript": "^7.0.2",
+    "@types/node": "^26.6.12",
+    "@types/vscode": "^1.150.0",
+    "typescript": "^7.1.2",
     "vscode-tmgrammar-test": "^0.1.3"
   }
 }
